@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" id="htmlRoot" dir="rtl">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>CAT Group</title><link rel="stylesheet" href="styles.css"></head>
+<body class="dark-bg">
+  <div class="page-wrap">
+    <header class="top-header">
+      <img src="cat_group_logo_transparent.png" alt="CAT Group" class="logo-large">
+      <div class="lang-switch"><button id="langBtn" class="lang-btn">EN / AR</button></div>
+    </header>
+    <main id="app" class="container">
+      <section id="auth-card" class="card centered">
+        <h2 class="title" data-i18n="title">منصة CAT Group للمتدربين</h2>
+        <div class="form-row"><label data-i18n="emp_label">الرقم الوظيفي</label><input id="employeeId" type="text" inputmode="numeric" placeholder="12345"></div>
+        <div class="form-row"><label data-i18n="pass_label">كلمة المرور</label><input id="password" type="password"></div>
+        <div class="form-actions"><button id="loginBtn" class="btn primary" data-i18n="login">تسجيل الدخول</button><button id="showRegister" class="btn" data-i18n="create_acc">إنشاء حساب</button></div>
+        <div id="auth-msg" class="msg"></div>
+      </section>
+      <section id="register-card" class="card centered hidden">
+        <h3 data-i18n="create_title">إنشاء حساب جديد</h3>
+        <div class="form-row"><label data-i18n="name_label">الاسم الكامل</label><input id="reg-name" type="text"></div>
+        <div class="form-row"><label data-i18n="emp_label">الرقم الوظيفي</label><input id="reg-employeeId" type="text" inputmode="numeric"></div>
+        <div class="form-row"><label data-i18n="pass_label">كلمة المرور</label><input id="reg-password" type="password"></div>
+        <div class="form-actions"><button id="registerBtn" class="btn primary" data-i18n="create">إنشاء</button><button id="showLogin" class="btn" data-i18n="back">العودة</button></div>
+        <div id="reg-msg" class="msg"></div>
+      </section>
+      <section id="dashboard" class="card hidden">
+        <div class="dash-top"><div class="user-info"><div class="user-name" id="userName"></div><div class="user-emp" id="userEmp"></div></div><div><button id="signOut" class="btn" data-i18n="signout">تسجيل الخروج</button></div></div>
+        <div class="grid2">
+          <div class="tile" id="viewFilesBtn"><div class="tile-icon">📂</div><div class="tile-title" data-i18n="view_files">استعراض الملفات المرفوعة</div></div>
+          <div class="tile" id="uploadFileBtn"><div class="tile-icon">⬆️</div><div class="tile-title" data-i18n="upload_file">رفع ملف جديد</div></div>
+          <div class="tile" id="uploadReportBtn"><div class="tile-icon">📝</div><div class="tile-title" data-i18n="upload_report">رفع تقرير جديد</div></div>
+          <div class="tile" id="notesBtn"><div class="tile-icon">💬</div><div class="tile-title" data-i18n="notes">ملاحظات و شكاوى</div></div>
+        </div>
+        <div id="panelArea" class="panel-area"></div>
+      </section>
+    </main>
+    <footer class="footer">© CAT Group</footer>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
